@@ -1,6 +1,7 @@
 <?php
 $input = readline("Введите числа через пробел: ");
-$arr = explode(" ", $input); 
+$arr = array_map('intval', explode(" ", $input)); 
+
 $isSorted = true;
 
 for ($i = 0; $i < count($arr) - 1; $i++) {
